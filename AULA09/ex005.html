@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeiros passos com DOM</title>
+    <style>
+        body{
+            background-color: rgb(27, 18, 156);
+            color: white;
+            font: normal 16px Arial;
+        }
+    </style>
+</head>
+<body>
+    <h1>Estudos com DOM</h1>
+    <p>Aqui vai o resultado</p>
+    <div class="mensagem" >Clique em mim </div>
+    <p>Aprendendo a usar o DOM em JavaScript</p>
+    <script>
+       var p1 = document.getElementsByTagName('p')[0] // pega o primeiro parágrafo pelo nome p
+       document.writeln(p1.innerText) // escreve o paragrafo que foi pego no TagName
+       p1.style.color = "blue" // muda a cor do parágrafo 
+
+    //    var mensagem = document.getElementById('mensagem') // pega a div pelo id
+    //    mensagem.style.background = "green" // muda a cor do background da div
+    //    mensagem.innerHTML = "Estou adicionando  pelo innerHtml"
+
+       var msg = document.querySelector('div.mensagem') // pega pelo querySelector usando . para class e  # para id, mais recomendado pois serve pra tudo 
+       msg.style.color = "red"
+    </script>
+    
+</body>
+</html>

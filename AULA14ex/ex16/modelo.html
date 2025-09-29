@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contando</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Vamos contar</h1>
+    </header>
+    <section>
+        <div>
+            <p>
+                Início:  
+                <input type="number" name="numberInicio" id="numberInicio" min="1">
+            </p>
+            <p>Fim: 
+                <input type="number" name="numberFim" id="numberFim">
+            </p>
+            <p>
+                Passo: 
+                <input type="number" name="numberPasso" id="numberPasso">
+            </p>
+            <input type="button" value="Contar" onclick="contar()">
+            <!-- Quando clicar no botão vai chamar a função contar no onclick -->
+        </div>
+        <div id="result">
+           Preparando a contagem...
+        </div>
+    </section>
+    <footer>
+        <p>&copy; Luiz Magalhães </p> 
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+@charset "UTF-8";
+
+body{
+    background-color: rgb(122, 122, 243);
+    font: normal 15pt Arial;
+}
+header{
+    color: white;
+    text-align: center;
+    /* alinha o texto */
+}
+section{
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    width: 500px;
+    margin: auto;
+    /* alinha horizontalmente no meio */
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.367) ;
+}
+#imagem{
+    border-radius: 50%;
+    width: 250px;
+    height: 250px;
+    /*  faz a imagem ficar redonda */
+}
+div{
+    text-align: center;
+    padding: 10px;
+}
+footer{
+    color: white;
+    text-align: center;
+    font-style: italic;
+}

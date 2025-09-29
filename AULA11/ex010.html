@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Condições</title>
+</head>
+<body>
+    <h1>Sistema de Multas</h1>
+    Velocidade do carro: <input type="number" name="txtvel" id="txtvel"> Km/h
+    <input type="button" value="Verificar" onclick="calcular()">
+
+    <div id="tela"></div>
+
+
+    <script>
+        function calcular(){
+            var velocidade = document.querySelector('input#txtvel').value // .value pois pega o valor do form
+            var tela = document.getElementById('tela')
+            tela.innerHTML = `<p> Sua velocidade é de ${velocidade}km/h`
+            if(velocidade > 60){
+                tela.innerHTML += "<p>Passou de 60km/h, paga a multa ai rapaz</p>"
+            }
+            else{
+                tela.innerHTML += "Dirija com segurança, boa viagem"
+            }
+        }
+    </script>
+</body>
+</html>
